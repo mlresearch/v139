@@ -30,12 +30,12 @@ lastpage: 8820
 page: 8810-8820
 order: 8810
 cycles: false
-bibtex_author: Rakotomamonjy, Alain and Liva, Ralaivola
+bibtex_author: Rakotomamonjy, Alain and Ralaivola, Liva
 author:
 - given: Alain
   family: Rakotomamonjy
-- given: Ralaivola
-  family: Liva
+- given: Liva
+  family: Ralaivola
 date: 2021-07-01
 address:
 container-title: Proceedings of the 38th International Conference on Machine Learning
