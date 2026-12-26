@@ -6,10 +6,10 @@ abstract: Many inference problems, such as sequential decision problems like A/B
   intervals that are valid uniformly over the growing-into-infinity sample sizes.
   To address this question, we provide a near-optimal confidence sequence for bounded
   random variables by utilizing Bentkus’ concentration results. We show that it improves
-  on the existing approaches that use the Cram{é}r-Chernoff technique such as the
-  Hoeffding, Bernstein, and Bennett inequalities. The resulting confidence sequence
-  is confirmed to be favorable in synthetic coverage problems, adaptive stopping algorithms,
-  and multi-armed bandit problems.
+  on the existing approaches that use the Cramér-Chernoff technique such as the Hoeffding,
+  Bernstein, and Bennett inequalities. The resulting confidence sequence is confirmed
+  to be favorable in synthetic coverage problems, adaptive stopping algorithms, and
+  multi-armed bandit problems.
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 publisher: PMLR
